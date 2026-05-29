@@ -1,0 +1,97 @@
+
+
+# Jurnal Vibecoding & Rekayasa Perangkat Lunak
+
+**Nama:** Muhammad Fayiz Shiddiq Yunus
+
+**Kelas:** X
+
+**Nama Proyek:** Weather Dashboard App
+
+**Link Vercel:** [Tautan Live Vercel]
+
+---
+
+# 1. Definisi Stack & Arsitektur
+
+* **Lingkungan Pengembangan:** ReactJS dengan Vite
+* **Routing:** `react-router-dom`
+* **Styling:** CSS Modules
+* **Manajemen State:** `useState` & `localStorage`
+* **AI Code Editor / LLM Assistant:** ChatGPT
+
+## Alasan Pemisahan Komponen:
+
+Saya membagi dashboard menjadi beberapa komponen seperti Navbar, WeatherCard, ForecastCard, dan WeatherInfo agar struktur kode lebih modular dan mudah dirawat. Dengan sistem component-based pada React, setiap bagian aplikasi dapat dikembangkan secara terpisah tanpa memengaruhi komponen lainnya.
+
+Saya menggunakan CSS Modules agar styling setiap komponen terisolasi dan tidak saling bentrok. Struktur folder `src/components` dibuat rapi supaya proses maintenance dan pengembangan fitur baru lebih mudah dilakukan.
+
+### Struktur Folder:
+
+```bash id="v7x2mq"
+src/
+│
+├── components/
+│   ├── Navbar.jsx
+│   ├── WeatherCard.jsx
+│   ├── ForecastCard.jsx
+│   └── WeatherInfo.jsx
+│
+├── styles/
+│   ├── Navbar.module.css
+│   ├── WeatherCard.module.css
+│   ├── ForecastCard.module.css
+│   └── WeatherInfo.module.css
+│
+├── data/
+│   └── weatherData.js
+│
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+#  2. Strategi Prompting
+
+## Prompt 1 (Fokus pada Logika / State):
+
+> "Buatkan dashboard cuaca React menggunakan data statis lokal dengan component WeatherCard dan ForecastCard serta rendering data menggunakan map()."
+
+## Prompt 2 (Fokus pada UI / Routing):
+
+> "Buatkan desain dashboard cuaca modern menggunakan React Vite dan CSS Modules dengan style glassmorphism dan responsive mobile."
+
+## Hasil Evaluasi Prompt:
+
+AI cukup membantu dalam membuat struktur dashboard dan component React. Namun, saya tetap harus memperjelas beberapa prompt terutama pada bagian CSS Modules karena beberapa className masih tertukar dengan CSS biasa.
+
+Saya juga beberapa kali mengoreksi layout responsive agar tampilan mobile lebih rapi dan nyaman dilihat.
+
+---
+
+#  3. Log Problem Solving
+
+* **Deskripsi Error / Bug:**
+
+> Styling beberapa komponen saling bertabrakan dan menyebabkan tampilan dashboard menjadi berantakan.
+
+* **Langkah Investigasi:**
+
+> Saya memeriksa className pada setiap komponen dan mengecek apakah file CSS sudah menggunakan format CSS Modules dengan benar. Saya juga menggunakan inspect element pada browser untuk melihat style yang bentrok.
+
+* **Kolaborasi dengan AI:**
+
+> "Perbaiki styling React saya menggunakan CSS Modules agar setiap komponen memiliki style yang terisolasi dan tidak bentrok."
+
+* **Solusi Akhir:**
+
+> Ternyata saya harus mengubah import CSS biasa menjadi CSS Modules menggunakan format `.module.css` dan memanggil class menggunakan `styles.className`. Setelah itu styling tiap komponen menjadi terpisah dan lebih rapi.
+
+---
+
+# 🎯 4. Refleksi Pribadi
+
+Setelah satu pekan menggunakan metode Vibecoding, saya memahami bahwa AI sangat membantu dalam mempercepat proses coding dan brainstorming desain aplikasi. Namun, manusia tetap menjadi pihak yang menentukan struktur aplikasi, alur data, dan keputusan teknis.
+
+Saya belajar bahwa AI hanya membantu menghasilkan kode, sedangkan programmer harus memahami cara kerja program dan mampu memperbaiki error secara mandiri. Selain itu, kemampuan membuat prompt yang detail dan jelas sangat penting agar hasil dari AI sesuai dengan kebutuhan proyek.
